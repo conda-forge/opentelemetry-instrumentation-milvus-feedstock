@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-milvus
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_milvus-${{ version }}.tar.gz
-  sha256: e660734f5af7277458d66b19093b338fcaf15000ad2cec83dda2160c3c073f0a
+  sha256: 7d4c898f2d2641a006dce506c2383a885adc0589827dd74c4f5d91f5db2200a6
 
 build:
   number: 0
